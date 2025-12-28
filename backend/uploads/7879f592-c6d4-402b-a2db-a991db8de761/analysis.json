@@ -1,0 +1,116 @@
+{
+    "missing_values": {
+        "Order_ID": 0,
+        "Customer_Location": 0,
+        "Restaurant_Location": 0,
+        "Distance": 0,
+        "Weather_Conditions": 0,
+        "Traffic_Conditions": 0,
+        "Delivery_Person_Experience": 0,
+        "Order_Priority": 0,
+        "Order_Time": 0,
+        "Vehicle_Type": 0,
+        "Restaurant_Rating": 0,
+        "Customer_Rating": 0,
+        "Delivery_Time": 0,
+        "Order_Cost": 0,
+        "Tip_Amount": 0
+    },
+    "numeric_columns": [
+        "Distance",
+        "Delivery_Person_Experience",
+        "Restaurant_Rating",
+        "Customer_Rating",
+        "Delivery_Time",
+        "Order_Cost",
+        "Tip_Amount"
+    ],
+    "categorical_columns": [
+        "Order_ID",
+        "Customer_Location",
+        "Restaurant_Location",
+        "Weather_Conditions",
+        "Traffic_Conditions",
+        "Order_Priority",
+        "Order_Time",
+        "Vehicle_Type"
+    ],
+    "statistics": {
+        "Distance": {
+            "count": 200.0,
+            "mean": 11.498050000000001,
+            "std": 6.84175538742851,
+            "min": 0.52,
+            "25%": 6.09,
+            "50%": 10.265,
+            "75%": 16.4975,
+            "max": 24.9
+        },
+        "Delivery_Person_Experience": {
+            "count": 200.0,
+            "mean": 5.25,
+            "std": 2.745027482448397,
+            "min": 1.0,
+            "25%": 3.0,
+            "50%": 5.0,
+            "75%": 8.0,
+            "max": 10.0
+        },
+        "Restaurant_Rating": {
+            "count": 200.0,
+            "mean": 3.7384999999999997,
+            "std": 0.7030212974893564,
+            "min": 2.5,
+            "25%": 3.2,
+            "50%": 3.8,
+            "75%": 4.3,
+            "max": 5.0
+        },
+        "Customer_Rating": {
+            "count": 200.0,
+            "mean": 3.6864999999999997,
+            "std": 0.697063294243001,
+            "min": 2.6,
+            "25%": 3.1,
+            "50%": 3.7,
+            "75%": 4.3,
+            "max": 5.0
+        },
+        "Delivery_Time": {
+            "count": 200.0,
+            "mean": 70.49494999999999,
+            "std": 29.830694303193024,
+            "min": 15.23,
+            "25%": 46.9975,
+            "50%": 72.775,
+            "75%": 96.65,
+            "max": 119.67
+        },
+        "Order_Cost": {
+            "count": 200.0,
+            "mean": 1046.4887,
+            "std": 548.568921934035,
+            "min": 122.3,
+            "25%": 553.27,
+            "50%": 1035.9499999999998,
+            "75%": 1543.125,
+            "max": 1997.42
+        },
+        "Tip_Amount": {
+            "count": 200.0,
+            "mean": 46.61665,
+            "std": 29.361706495350294,
+            "min": 1.24,
+            "25%": 21.6025,
+            "50%": 47.53,
+            "75%": 70.245,
+            "max": 99.74
+        }
+    },
+    "plots": [
+        "uploads\\7879f592-c6d4-402b-a2db-a991db8de761\\plots\\correlation.png",
+        "uploads\\7879f592-c6d4-402b-a2db-a991db8de761\\plots\\Distance_dist.png",
+        "uploads\\7879f592-c6d4-402b-a2db-a991db8de761\\plots\\Delivery_Person_Experience_dist.png",
+        "uploads\\7879f592-c6d4-402b-a2db-a991db8de761\\plots\\Restaurant_Rating_dist.png"
+    ]
+}

@@ -1,0 +1,7 @@
+{
+    "LogisticRegression": 1.0,
+    "RandomForest": 1.0,
+    "GradientBoosting": 0.9743589743589742,
+    "SVC": 1.0,
+    "KNN": 1.0
+}
